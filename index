@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meine erste Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+    h1 { color: #2c5282; }
+  </style>
+</head>
+<body>
+  <h1>Hallo Welt!</h1>
+  <p>Das ist meine erste Website, gehostet auf GitHub Pages.</p>
+</body>
+</html>
